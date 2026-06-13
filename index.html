@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WanderVista Travel - Premium luxury travel agency offering bespoke tour packages, luxury resorts, and adventure travel planning.">
+    <meta name="keywords" content="luxury travel, tour operator, maldives vacation, swiss alps hike, bespoke travel agent">
+    <meta name="author" content="WanderVista Travel">
+    <title>WanderVista Travel - Premium Luxury Travel Agency</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=1.4">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo" id="header-logo">
+                <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary" id="nav-cta-btn">Book Now</a>
+                <div class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Bespoke Luxury Travel</span>
+                <h1>Crafting Your Ultimate Travel Memories</h1>
+                <p class="hero-desc">Discover the world's most breathtaking destinations with custom-tailored itineraries designed for families, adventurers, and luxury travelers.</p>
+                <div class="hero-btns">
+                    <a href="packages.html" class="btn btn-primary">View Packages <i class="fas fa-calendar-alt"></i></a>
+                    <a href="about.html" class="btn btn-secondary btn-white">Our Story</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- FLOATING SEARCH BAR -->
+        <div class="search-container">
+            <form action="destinations.html" method="GET" class="search-box" id="hero-search-form">
+                <div class="search-group">
+                    <label for="dest-search-input">Where to?</label>
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <input type="text" id="dest-search-input" name="search" placeholder="Enter destination..." required>
+                    </div>
+                </div>
+                <div class="search-group">
+                    <label for="dest-category-input">Travel Type</label>
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-suitcase"></i>
+                        <select id="dest-category-input" name="category">
+                            <option value="all">All Categories</option>
+                            <option value="beach">Beach & Relaxation</option>
+                            <option value="adventure">Alpine Adventure</option>
+                            <option value="nature">Nature & Wildlife</option>
+                            <option value="city">City Tours</option>
+                            <option value="luxury">Luxury Yachting</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="search-group">
+                    <label for="dest-date-input">Travel Date</label>
+                    <div class="search-input-wrapper">
+                        <i class="far fa-calendar-alt"></i>
+                        <input type="date" id="dest-date-input" name="date">
+                    </div>
+                </div>
+                <div class="search-group">
+                    <label for="dest-budget-input">Max Budget</label>
+                    <div class="search-input-wrapper">
+                        <i class="fas fa-rupee-sign"></i>
+                        <select id="dest-budget-input" name="budget">
+                            <option value="any">Any Price</option>
+                            <option value="50000">Under ₹50,000</option>
+                            <option value="100000">Under ₹1,00,000</option>
+                            <option value="150000">Under ₹1,50,000</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary" id="search-submit-btn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- POPULAR DESTINATIONS -->
+    <section class="section" style="padding-top: 160px;">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Exotic Escapes</span>
+                <h2 class="section-title">Popular Destinations</h2>
+                <p>Explore our highly-rated handpicked destinations around the globe. Pure luxury awaits you.</p>
+            </div>
+            
+            <div class="destination-grid">
+                <!-- Destination Card 1 -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="assets/images/dest_beach.png" alt="Maldives">
+                        <span class="badge badge-primary dest-badge">Beach</span>
+                    </div>
+                    <div class="dest-content">
+                        <div class="dest-meta">
+                            <span class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(142)</span>
+                            </span>
+                            <span class="duration"><i class="far fa-clock"></i> 7 Days</span>
+                        </div>
+                        <h3 class="dest-title"><a href="destination-detail.html?id=maldives">Maldives Paradise</a></h3>
+                        <p class="dest-desc">Experience the ultimate luxury in overwater villas, crystal clear waters, and vibrant marine life.</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">
+                                From <span>₹1,09,999</span>
+                            </div>
+                            <a href="destination-detail.html?id=maldives" class="btn btn-secondary btn-link">Explore Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 2 -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600&auto=format&fit=crop&q=80" alt="Taj Mahal">
+                        <span class="badge badge-primary dest-badge">City Tours</span>
+                    </div>
+                    <div class="dest-content">
+                        <div class="dest-meta">
+                            <span class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(165)</span>
+                            </span>
+                            <span class="duration"><i class="far fa-clock"></i> 6 Days</span>
+                        </div>
+                        <h3 class="dest-title"><a href="destination-detail.html?id=taj-heritage">Taj Mahal & Rajasthan</a></h3>
+                        <p class="dest-desc">Explore the Golden Triangle of India, featuring historical forts, royal palaces, and the majestic Taj Mahal.</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">
+                                From <span>₹82,999</span>
+                            </div>
+                            <a href="destination-detail.html?id=taj-heritage" class="btn btn-secondary btn-link">Explore Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Destination Card 3 -->
+                <div class="destination-card">
+                    <div class="dest-img-container">
+                        <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=600&auto=format&fit=crop&q=80" alt="Kerala Backwaters">
+                        <span class="badge badge-primary dest-badge">Nature</span>
+                    </div>
+                    <div class="dest-content">
+                        <div class="dest-meta">
+                            <span class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(94)</span>
+                            </span>
+                            <span class="duration"><i class="far fa-clock"></i> 6 Days</span>
+                        </div>
+                        <h3 class="dest-title"><a href="destination-detail.html?id=kerala-backwaters">Kerala Backwaters & Canals</a></h3>
+                        <p class="dest-desc">Float in absolute tranquility on traditional houseboats along scenic palm-fringed backwaters.</p>
+                        <div class="dest-footer">
+                            <div class="dest-price">
+                                From <span>₹65,999</span>
+                            </div>
+                            <a href="destination-detail.html?id=kerala-backwaters" class="btn btn-secondary btn-link">Explore Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="destinations.html" class="btn btn-primary">See All Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Luxury Service</span>
+                <h2 class="section-title">Why Choose WanderVista Travel</h2>
+                <p>We craft premium travels with maximum customer support, transparent pricing, and luxury guarantees.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Luxury Accommodation</h3>
+                    <p>We partner only with verified 5-star hotels, private resorts, and boutique lodges worldwide.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>Bespoke Itineraries</h3>
+                    <p>Tailor-made schedules designed by localized travel experts matching your unique speed and interests.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Safe & Secure Booking</h3>
+                    <p>Full travel protection plans, emergency local support, and verified secure payment gateways.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>24/7 Concierge Support</h3>
+                    <p>Dedicated personal travel consultants standing by to support changes, bookings, and emergency tasks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAVEL STATISTICS COUNTERS -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2 class="counter-value" data-target="15" data-suffix="k+">0</h2>
+                    <p>Happy Travelers</p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter-value" data-target="120" data-suffix="+">0</h2>
+                    <p>Destinations</p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter-value" data-target="250" data-suffix="+">0</h2>
+                    <p>Luxury Packages</p>
+                </div>
+                <div class="stat-item">
+                    <h2 class="counter-value" data-target="99" data-suffix="%">0</h2>
+                    <p>Satisfaction Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CLIENT TESTIMONIALS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Real Reviews</span>
+                <h2 class="section-title">What Travelers Say</h2>
+                <p>Hear feedback from guests who booked their luxury honeymoons, family stays, and summits with us.</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonials-container">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80" alt="Sarah Johnson" class="test-avatar">
+                        <div class="rating-stars" style="justify-content: center; margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="test-text">"Booking our Maldives honeymoon via WanderVista Travel was the best decision. The overwater villa was spectacular, the transfers were seamless, and the concierge arranged a surprise candlelight dinner on the beach. Absolutely flawless service!"</p>
+                        <div class="test-author">
+                            <h4>Sarah Johnson</h4>
+                            <span>New York, USA</span>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80" alt="David Chen" class="test-avatar">
+                        <div class="rating-stars" style="justify-content: center; margin-bottom: 15px;">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="test-text">"The Alpine Explorer package in Switzerland exceeded every expectation. The hiking routes recommended by our local expert guide were breath-taking, and the glacier cable car ride was legendary. 5-star rating for preparation and customer service."</p>
+                        <div class="test-author">
+                            <h4>David Chen</h4>
+                            <span>Vancouver, Canada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-nav"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p>Have questions about bookings, deposits, itineraries, or guides? Check our standard answers below.</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-header">
+                        How do I customize a package itinerary?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Every package listed can be fully customized! Once you select a package or contact us, our local travel expert will collaborate with you via phone, WhatsApp, or email to custom-tailor accommodation choices, day trips, and dining reservations.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        What is your flexible cancellation policy?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            We offer premium flexible booking! You can cancel or reschedule any of our standard tours up to 14 days before departure for a full refund. Bookings within 14 days are subject to partial credits for future travels.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        Are flights included in the package cost?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Our standard package listings cover premium ground transfers, 5-star hotel stays, activities, and localized guides. Flights are not included by default, but our travel desk can book flight tickets as a custom add-on.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the Wanderer's Club</h2>
+                    <p>Subscribe to receive exclusive luxury flight offers, bespoke travel guides, and early access notifications.</p>
+                </div>
+                <form id="newsletter-form" class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address..." required aria-label="Newsletter Email Address">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:#fff; margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+                    </a>
+                    <p>We are a premium global travel operator and boutique concierge dedicated to crafting unforgettable luxury escapes for the discerning traveler.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html?category=beach">Beach Getaways</a></li>
+                        <li><a href="destinations.html?category=adventure">Alpine Trekking</a></li>
+                        <li><a href="destinations.html?category=nature">Nature Wildlife</a></li>
+                        <li><a href="destinations.html?category=city">Futuristic Cities</a></li>
+                        <li><a href="destinations.html?category=luxury">Yacht Charters</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Office Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office:</strong>
+                                <p>500 Fifth Avenue, Floor 42<br>New York, NY 10110</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone Helpline:</strong>
+                                <p>+1 (555) 019-9000</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Support Email:</strong>
+                                <p>support@wandervistatravel.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderVista Travel. All Rights Reserved. Crafted with care.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATS -->
+    <div id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    <div id="whatsapp-btn" class="whatsapp-float" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js?v=1.4"></script>
+</body>
+</html>

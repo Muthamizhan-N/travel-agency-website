@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore WanderVista Travel's curated luxury destinations including the Maldives, Swiss Alps, Tokyo, and Amalfi Coast.">
+    <title>Luxury Travel Destinations - WanderVista Travel</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=1.4">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+                <div class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Explore The World</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Destinations</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS CATALOG SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Luxury Escapes</span>
+                <h2 class="section-title">Discover Our Destinations</h2>
+                <p>Use the search and category filters below to find the perfect luxury trip that matches your travel lifestyle.</p>
+            </div>
+
+            <!-- Filter Panel -->
+            <div class="filter-container">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="dest-search" placeholder="Search destinations...">
+                </div>
+                <div class="filter-pills" id="filter-pills">
+                    <div class="filter-pill active" data-category="all">All Trips</div>
+                    <div class="filter-pill" data-category="beach">Beach</div>
+                    <div class="filter-pill" data-category="adventure">Adventure</div>
+                    <div class="filter-pill" data-category="nature">Nature</div>
+                    <div class="filter-pill" data-category="city">City Tours</div>
+                    <div class="filter-pill" data-category="luxury">Luxury</div>
+                </div>
+            </div>
+
+            <!-- Destinations Dynamic Grid -->
+            <div class="destination-grid" id="destinations-grid">
+                <!-- Javascript will populate the cards dynamically here from the mock DB -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Travel Information</span>
+                <h2 class="section-title">Destination Guidelines & FAQs</h2>
+                <p>Get helpful hints on passports, local currencies, insurance, and medical safety regulations.</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-header">
+                        Do I need a tourist visa for these destinations?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Visa requirements vary depending on your nationality and destination. For US, Canadian, and UK citizens, popular spots like the Maldives and Swiss Alps offer visa-free or visa-on-arrival entry for tourist stays up to 30-90 days. Our concierge desk will supply full visa support paperwork after booking.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        Is travel insurance included in the package?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            While we don't pack insurance into standard tour pricing, we highly recommend travel protection. We offer comprehensive premium trip-cancellation, medical emergency, and lost luggage insurance as an add-on during Step 3 of the booking process.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header">
+                        Can I book a private group tour?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Absolutely! We specialize in private family escapes, company incentives, and closed group retreats. Contact our groups department through the contact page, and we will tailor-make a custom route with private yachts or lodges.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:#fff; margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+                    </a>
+                    <p>We are a premium global travel operator and boutique concierge dedicated to crafting unforgettable luxury escapes for the discerning traveler.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html?category=beach">Beach Getaways</a></li>
+                        <li><a href="destinations.html?category=adventure">Alpine Trekking</a></li>
+                        <li><a href="destinations.html?category=nature">Nature Wildlife</a></li>
+                        <li><a href="destinations.html?category=city">Futuristic Cities</a></li>
+                        <li><a href="destinations.html?category=luxury">Yacht Charters</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Office Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office:</strong>
+                                <p>500 Fifth Avenue, Floor 42<br>New York, NY 10110</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone Helpline:</strong>
+                                <p>+1 (555) 019-9000</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Support Email:</strong>
+                                <p>support@wandervistatravel.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderVista Travel. All Rights Reserved. Crafted with care.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATS -->
+    <div id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    <div id="whatsapp-btn" class="whatsapp-float" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js?v=1.4"></script>
+</body>
+</html>

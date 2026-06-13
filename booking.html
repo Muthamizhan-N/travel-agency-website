@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your premium luxury travel package online. Five-step booking wizard with secure validation and instant quotes.">
+    <title>Book Your Luxury Tour - WanderVista Travel</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=1.4">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary active">Book Now</a>
+                <div class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Travel Booking</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Booking</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING WIZARD SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="booking-wizard">
+                
+                <!-- Progress bar tracker -->
+                <div class="booking-progress">
+                    <div class="progress-step active" data-step="1">
+                        <span class="progress-num">1</span>
+                        <span class="progress-label">Destination</span>
+                    </div>
+                    <div class="progress-step" data-step="2">
+                        <span class="progress-num">2</span>
+                        <span class="progress-label">Dates</span>
+                    </div>
+                    <div class="progress-step" data-step="3">
+                        <span class="progress-num">3</span>
+                        <span class="progress-label">Travelers</span>
+                    </div>
+                    <div class="progress-step" data-step="4">
+                        <span class="progress-num">4</span>
+                        <span class="progress-label">Summary</span>
+                    </div>
+                    <div class="progress-step" data-step="5">
+                        <span class="progress-num">5</span>
+                        <span class="progress-label">Confirm</span>
+                    </div>
+                </div>
+
+                <!-- Form Wizard Container -->
+                <form id="booking-wizard-form">
+                    
+                    <!-- STEP 1: Select Destination -->
+                    <div class="booking-step-content active" data-step="1">
+                        <h3 style="font-size:1.5rem; margin-bottom:15px; color:var(--secondary);"><i class="fas fa-map-marked-alt text-primary"></i> Select Your Destination</h3>
+                        <p style="margin-bottom:30px; color:var(--text-light);">Select your desired travel getaway. Pricing is calculated per guest and excludes local tourism taxes.</p>
+                        
+                        <div class="booking-form-group">
+                            <label for="booking-dest">Choose Travel Destination</label>
+                            <select id="booking-dest" name="destination" required>
+                                <!-- Populated dynamically by script.js -->
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Dates and Durations -->
+                    <div class="booking-step-content" data-step="2">
+                        <h3 style="font-size:1.5rem; margin-bottom:15px; color:var(--secondary);"><i class="far fa-calendar-alt text-primary"></i> Select Travel Dates</h3>
+                        <p style="margin-bottom:30px; color:var(--text-light);">Define your preferred departure date and vacation length. Flexible adjustments are supported.</p>
+                        
+                        <div class="booking-form-grid">
+                            <div class="booking-form-group">
+                                <label for="booking-date">Departure Date</label>
+                                <input type="date" id="booking-date" name="date" required>
+                            </div>
+                            <div class="booking-form-group">
+                                <label for="booking-duration">Duration (Days)</label>
+                                <input type="number" id="booking-duration" name="duration" value="7" min="1" max="30" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Traveler Details -->
+                    <div class="booking-step-content" data-step="3">
+                        <h3 style="font-size:1.5rem; margin-bottom:15px; color:var(--secondary);"><i class="fas fa-users text-primary"></i> Traveler Details</h3>
+                        <p style="margin-bottom:30px; color:var(--text-light);">Please input primary contact details. Travel summaries and confirmation slips will be sent to the email provided.</p>
+                        
+                        <div class="booking-form-grid">
+                            <div class="booking-form-group">
+                                <label for="traveler-name">Lead Traveler Full Name</label>
+                                <input type="text" id="traveler-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="booking-form-group">
+                                <label for="traveler-num">Number of Travelers (Guests)</label>
+                                <input type="number" id="traveler-num" value="2" min="1" max="10" required>
+                            </div>
+                            <div class="booking-form-group">
+                                <label for="traveler-email">Email Address</label>
+                                <input type="email" id="traveler-email" placeholder="john.doe@example.com" required>
+                            </div>
+                            <div class="booking-form-group">
+                                <label for="traveler-phone">Phone Number</label>
+                                <input type="tel" id="traveler-phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                            <div class="booking-form-group full-width">
+                                <label for="traveler-notes">Special Requirements / Dietary Notes (Optional)</label>
+                                <textarea id="traveler-notes" rows="3" placeholder="Describe any room upgrades, allergies, or airport pickup schedules..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 4: Booking Summary -->
+                    <div class="booking-step-content" data-step="4">
+                        <h3 style="font-size:1.5rem; margin-bottom:15px; color:var(--secondary);"><i class="fas fa-receipt text-primary"></i> Booking Quote Summary</h3>
+                        <p style="margin-bottom:20px; color:var(--text-light);">Review your luxury travel breakdown before confirming. Your booking is temporarily locked for 15 minutes.</p>
+                        
+                        <div class="booking-summary-box">
+                            <div class="booking-summary-row">
+                                <span>Destination Package:</span>
+                                <span id="summary-destination" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Departure Date:</span>
+                                <span id="summary-date" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Vacation Length:</span>
+                                <span id="summary-duration" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Lead Traveler:</span>
+                                <span id="summary-traveler-name" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Traveler Email:</span>
+                                <span id="summary-traveler-email" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Total Guest(s):</span>
+                                <span id="summary-travelers-count" style="font-weight:600;">--</span>
+                            </div>
+                            <div class="booking-summary-row" style="margin-top: 15px;">
+                                <span>Subtotal Cost:</span>
+                                <span id="summary-subtotal">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Tourism Tax (8%):</span>
+                                <span id="summary-tax">--</span>
+                            </div>
+                            <div class="booking-summary-row">
+                                <span>Total Cost (incl. tax):</span>
+                                <span id="summary-total" style="font-size:1.25rem; font-weight:700;">--</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 5: Success Confirmation -->
+                    <div class="booking-step-content" data-step="5">
+                        <div class="success-screen">
+                            <div class="success-icon"><i class="fas fa-check"></i></div>
+                            <h2>Booking Confirmed!</h2>
+                            <p style="color:var(--text-light); margin-bottom:12px;">Your reservation query has been successfully transmitted to our travel desk.</p>
+                            <p class="success-ref">Booking Reference Number: <span id="booking-ref-id">WTR-000000</span></p>
+                            
+                            <div style="background-color:var(--bg-main); border:1px solid var(--border-color); padding:24px; border-radius:12px; max-width:550px; margin:0 auto 30px; text-align:left;">
+                                <h4 style="margin-bottom:8px; font-size:1.05rem;"><i class="fas fa-info-circle text-primary"></i> Next Steps for Travelers:</h4>
+                                <ul style="display:flex; flex-direction:column; gap:8px; font-size:0.875rem; color:var(--text-light);">
+                                    <li>1. Our luxury travel advisor will verify resort vacancy and email your official trip invoice.</li>
+                                    <li>2. Flight schedules, airport pickups, and local guide credentials will be sent.</li>
+                                    <li>3. Rest easy, WanderVista Travel secures your flight vouchers and luggage transfers.</li>
+                                </ul>
+                            </div>
+                            
+                            <a href="index.html" class="btn btn-primary">Return to Home Page</a>
+                        </div>
+                    </div>
+
+                    <!-- Wizard Actions Footer -->
+                    <div class="booking-wizard-footer">
+                        <button type="button" id="booking-prev" class="btn btn-secondary">Previous Step</button>
+                        <button type="button" id="booking-next" class="btn btn-primary">Next Step</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:#fff; margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+                    </a>
+                    <p>We are a premium global travel operator and boutique concierge dedicated to crafting unforgettable luxury escapes for the discerning traveler.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html?category=beach">Beach Getaways</a></li>
+                        <li><a href="destinations.html?category=adventure">Alpine Trekking</a></li>
+                        <li><a href="destinations.html?category=nature">Nature Wildlife</a></li>
+                        <li><a href="destinations.html?category=city">Futuristic Cities</a></li>
+                        <li><a href="destinations.html?category=luxury">Yacht Charters</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Office Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office:</strong>
+                                <p>500 Fifth Avenue, Floor 42<br>New York, NY 10110</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone Helpline:</strong>
+                                <p>+1 (555) 019-9000</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Support Email:</strong>
+                                <p>support@wandervistatravel.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderVista Travel. All Rights Reserved. Crafted with care.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script File -->
+    <script src="js/script.js?v=1.4"></script>
+</body>
+</html>

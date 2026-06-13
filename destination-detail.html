@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the luxury itinerary, travel reviews, inclusions, and booking options for this exotic travel package.">
+    <title>Travel Tour Details - WanderVista Travel</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=1.4">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html" class="active">Destinations</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+                <div class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- DYNAMIC BANNER -->
+    <section class="page-banner" id="detail-banner">
+        <div class="container">
+            <h1 id="detail-title">Loading Tour Details...</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="destinations.html">Destinations</a>
+                <span>/</span>
+                <span id="breadcrumb-current">Details</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- DETAIL LAYOUT -->
+    <section class="section" id="detail-layout-container">
+        <div class="container">
+            <div class="detail-layout">
+                <!-- Left Details Info -->
+                <div class="detail-left">
+                    <div class="detail-info-block" style="padding:0; overflow:hidden; border:none; background:transparent; box-shadow:none;">
+                        <img id="detail-img-main" src="assets/images/hero_bg.png" alt="Tour Main View" style="width:100%; height:450px; object-fit:cover; border-radius:16px; margin-bottom:30px; box-shadow:var(--shadow-md);">
+                    </div>
+
+                    <div class="detail-info-block">
+                        <h2>Trip Overview</h2>
+                        <p id="detail-desc-overview" style="font-size:1.05rem; margin-bottom:20px;">Loading overview description details...</p>
+                        <p>Our tour routes are designed to afford you a comfortable balance of structure and independence. You'll stay in boutique premium hotel suites, travel in modern private cars, and follow local English guides who highlight the authentic culture of the region.</p>
+                    </div>
+
+                    <div class="detail-info-block">
+                        <h2>Highlights & Inclusions</h2>
+                        <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:20px;">
+                            <div>
+                                <h3 style="font-size:1.15rem; margin-bottom:12px; color:var(--primary);"><i class="fas fa-check-square"></i> Package Inclusions</h3>
+                                <ul id="detail-included-list" style="display:flex; flex-direction:column; gap:10px;">
+                                    <!-- Populated dynamically -->
+                                </ul>
+                            </div>
+                            <div>
+                                <h3 style="font-size:1.15rem; margin-bottom:12px; color:var(--accent);"><i class="fas fa-star"></i> Featured Highlights</h3>
+                                <ul id="detail-highlights-list" style="display:flex; flex-direction:column; gap:10px;">
+                                    <!-- Populated dynamically -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="detail-info-block">
+                        <h2>Interactive Image Gallery</h2>
+                        <div class="detail-gallery">
+                            <div class="detail-gallery-item"><img src="assets/images/dest_beach.png" alt="Gallery View 1"></div>
+                            <div class="detail-gallery-item"><img src="assets/images/dest_adventure.png" alt="Gallery View 2"></div>
+                            <div class="detail-gallery-item"><img src="assets/images/dest_nature.png" alt="Gallery View 3"></div>
+                        </div>
+                    </div>
+
+                    <div class="detail-info-block">
+                        <h2>Day-by-Day Itinerary</h2>
+                        <div class="itinerary-list" id="detail-itinerary-list">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Client Reviews Section -->
+                    <div class="detail-info-block">
+                        <h2>Client Reviews & Score</h2>
+                        <div style="display:flex; align-items:center; gap:30px; margin-top:20px;">
+                            <div style="background-color:var(--primary-light); color:var(--primary); padding:24px 30px; border-radius:12px; text-align:center;">
+                                <h3 id="detail-review-score" style="font-size:3.5rem; line-height:1; color:var(--primary);">4.9</h3>
+                                <span style="font-weight:700; text-transform:uppercase; font-size:0.75rem; letter-spacing:1px;">Average rating</span>
+                            </div>
+                            <div>
+                                <span class="rating-stars" style="font-size:1.25rem; margin-bottom:8px;">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </span>
+                                <p>Over 98% of our luxury travelers reported full satisfaction on this specific package journey, highlighting tour guides and high-end room stays.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Sidebar booking widget -->
+                <div class="detail-sidebar">
+                    <div class="detail-sidebar-card">
+                        <div class="detail-price-box">
+                            <span class="sidebar-price-label">Starting Price</span>
+                            <span class="sidebar-price" id="sidebar-price-val">₹1,09,999</span>
+                            <span style="font-size:0.8rem; color:var(--text-light);">per person (tax excl.)</span>
+                        </div>
+                        
+                        <ul class="detail-meta-list" style="margin-bottom:24px;">
+                            <li>
+                                <span>Duration:</span>
+                                <span id="sidebar-duration-val">7 Days</span>
+                            </li>
+                            <li>
+                                <span>Destination:</span>
+                                <span id="sidebar-dest-val">Maldives</span>
+                            </li>
+                            <li>
+                                <span>Tour Type:</span>
+                                <span>Guided / Private</span>
+                            </li>
+                            <li>
+                                <span>Hotel class:</span>
+                                <span style="color:var(--accent);"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></span>
+                            </li>
+                        </ul>
+
+                        <div style="display:flex; flex-direction:column; gap:12px;">
+                            <a href="#" id="booking-cta-btn" class="btn btn-primary" style="width:100%;">Book Tour Online <i class="fas fa-ticket-alt"></i></a>
+                            <button id="email-inquiry-btn" class="btn btn-secondary" style="width:100%;"><i class="fas fa-envelope"></i> Email Inquiry</button>
+                            <button id="whatsapp-btn" class="btn btn-secondary" style="width:100%; border-color:#25d366; color:#25d366;"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:#fff; margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+                    </a>
+                    <p>We are a premium global travel operator and boutique concierge dedicated to crafting unforgettable luxury escapes for the discerning traveler.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html?category=beach">Beach Getaways</a></li>
+                        <li><a href="destinations.html?category=adventure">Alpine Trekking</a></li>
+                        <li><a href="destinations.html?category=nature">Nature Wildlife</a></li>
+                        <li><a href="destinations.html?category=city">Futuristic Cities</a></li>
+                        <li><a href="destinations.html?category=luxury">Yacht Charters</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Office Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office:</strong>
+                                <p>500 Fifth Avenue, Floor 42<br>New York, NY 10110</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone Helpline:</strong>
+                                <p>+1 (555) 019-9000</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Support Email:</strong>
+                                <p>support@wandervistatravel.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderVista Travel. All Rights Reserved. Crafted with care.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATS -->
+    <div id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js?v=1.4"></script>
+</body>
+</html>

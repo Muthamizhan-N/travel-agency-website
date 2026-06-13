@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the luxury travel packages offered by Wander Travel. Sort by price or popularity, and book now.">
+    <title>Luxury Tour Packages - WanderVista Travel</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css?v=1.4">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="packages.html" class="active">Packages</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+                <div class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Tour Packages</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Packages</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGES CATALOG SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Luxury Bundles</span>
+                <h2 class="section-title">Our Premium Tour Packages</h2>
+                <p>Browse our catalog of luxury packages featuring verified guides, transfers, and resort bookings. Use sorting controls to refine your choice.</p>
+            </div>
+
+            <!-- Packages Control panel -->
+            <div class="packages-control-panel">
+                <div>
+                    Showing all premium travel bundles
+                </div>
+                <div>
+                    <label for="sort-packages" style="font-weight:600; margin-right:10px;">Sort By:</label>
+                    <select id="sort-packages" class="sort-select">
+                        <option value="popular">Most Popular</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Packages Catalog Grid -->
+            <div class="packages-grid" id="packages-grid">
+                <!-- Javascript will dynamically render packages here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTIONAL CTA BANNER -->
+    <section class="section" style="background-color: var(--secondary); color: var(--text-white); padding: 80px 0; border-top:1px solid var(--border-color);">
+        <div class="container">
+            <div style="display:grid; grid-template-columns: 2fr 1fr; gap:40px; align-items:center;">
+                <div>
+                    <span class="badge badge-primary" style="margin-bottom:15px; background-color:var(--primary); color:#fff;">Special Offer</span>
+                    <h2 style="color: #fff; font-size: 2.25rem; margin-bottom: 12px;">Save up to 15% on Autumn Treks</h2>
+                    <p style="color:#cbd5e1;">Book any Swiss Alps or Costa Rica hiking package before August 31st and secure automatic early bird discounts. Includes free cancelations up to 14 days.</p>
+                </div>
+                <div style="text-align:right;">
+                    <a href="booking.html" class="btn btn-primary" style="background-color:var(--primary); box-shadow:none;">Book Package Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="color:#fff; margin-bottom: 20px;">
+                        <img src="assets/images/logo.png" alt="WanderVista Travel Logo" class="logo-img"> WanderVista<span>Travel</span>
+                    </a>
+                    <p>We are a premium global travel operator and boutique concierge dedicated to crafting unforgettable luxury escapes for the discerning traveler.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="packages.html">Tour Packages</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html?category=beach">Beach Getaways</a></li>
+                        <li><a href="destinations.html?category=adventure">Alpine Trekking</a></li>
+                        <li><a href="destinations.html?category=nature">Nature Wildlife</a></li>
+                        <li><a href="destinations.html?category=city">Futuristic Cities</a></li>
+                        <li><a href="destinations.html?category=luxury">Yacht Charters</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Office Details</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Head Office:</strong>
+                                <p>500 Fifth Avenue, Floor 42<br>New York, NY 10110</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Phone Helpline:</strong>
+                                <p>+1 (555) 019-9000</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Support Email:</strong>
+                                <p>support@wandervistatravel.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderVista Travel. All Rights Reserved. Crafted with care.</p>
+                <p><a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE FLOATS -->
+    <div id="scroll-top" class="scroll-top" aria-label="Scroll to Top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+    <div id="whatsapp-btn" class="whatsapp-float" aria-label="Contact via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <!-- Script File -->
+    <script src="js/script.js?v=1.4"></script>
+</body>
+</html>
